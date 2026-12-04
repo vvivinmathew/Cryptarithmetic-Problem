@@ -1,6 +1,6 @@
 <h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
-<h3>Name:S.Rohith kumar</h3>
-<h3>Register Number: 212224240153</h3>
+<h3>Name:vivin mathew vr</h3>
+<h3>Register Number: 212224040367</h3>
 <H3>Aim:</H3>
 <p>
     To solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
